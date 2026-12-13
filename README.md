@@ -2,6 +2,8 @@
 
 A local-only disk cleaner for macOS, written in SwiftUI. No network, no telemetry, no Xcode project: one script builds it. Covers caches for creative apps (Adobe, DaVinci, Final Cut, CapCut, Lightroom), dev caches, duplicate files, similar photos, app removal with leftovers, a space map, and a menu bar free-space indicator. Everything goes to the Trash by default.
 
+![Clean UP dashboard](screenshots/dashboard.jpg)
+
 （以下為中文說明）
 
 只在本機運作的 macOS 硬碟清理工具。不連網、不收集資料，不用 Xcode 專案檔，一行指令就能編譯。
